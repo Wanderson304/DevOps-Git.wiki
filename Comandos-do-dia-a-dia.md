@@ -36,6 +36,12 @@ $ code <br>
 Mudar o diretório de trabalho <br>
 cd /[letra do diretório]
 
+Criar uma pasta <br>
+mkdir [Nome da pasta]
+
+Criar um arquivo <br>
+touch [nome do arquivo] <br>
+
 
 
 
