@@ -21,7 +21,7 @@ $ clear <br>
 
 Exibir nome e e-mail associado ao Git <br>
 
-$ git config user.nome [Enter] <br>
+$ git config user.name [Enter] <br>
 $ git config user.email [Enter] <br>
 
 
