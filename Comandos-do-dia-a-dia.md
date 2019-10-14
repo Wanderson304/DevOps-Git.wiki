@@ -24,4 +24,20 @@ Exibir nome e e-mail associado ao Git <br>
 $ git config user.name [Enter] <br>
 $ git config user.email [Enter] <br>
 
+Exibir editor padrão associado ao Git <br>
+$ git config core.editor <br>
+
+Setar um editor padrão ao Git <br>
+$ git config --global core.editor ["Caminho do executável do editor"] <br>
+
+Abrir o Editor padrão associado ao Git <br>
+$ code <br>
+
+Mudar o diretório de trabalho <br>
+cd /[letra do diretório]
+
+
+
+
+
 
