@@ -7,42 +7,42 @@ Obs: <br>
 - O [?????] também é usada para informar que Enter precisa ser pressionado <br>
 após um comando.
 
-Exibir a versão do Git <br>
+**Exibir a versão do Git**<br>
 $ git version <br>
 
-Adicionar um nome ao Git <br>
+**Adicionar um nome ao Git** <br>
 $ git config --global user.name ["Nome_escolhido"] <br>
 
-Adicionar um e-mail ao Git <br>
+**Adicionar um e-mail ao Git** <br>
 $ git config --global user.email ["Digite_um_e-mail"] <br>
 
-Limpar a tela do terminal <br>
+**Limpar a tela do terminal** <br>
 $ clear <br>
 
-Exibir nome e e-mail associado ao Git <br>
+**Exibir nome e e-mail associado ao Git** <br>
 
 $ git config user.name [Enter] <br>
 $ git config user.email [Enter] <br>
 
-Exibir editor padrão associado ao Git <br>
+**Exibir editor padrão associado ao Git** <br>
 $ git config core.editor <br>
 
-Setar um editor padrão ao Git <br>
+**Setar um editor padrão ao Git** <br>
 $ git config --global core.editor ["Caminho do executável do editor"] <br>
 
-Abrir o Editor padrão associado ao Git <br>
+**Abrir o Editor padrão associado ao Git** <br>
 $ code <br>
 
-Mudar o diretório de trabalho <br>
+**Mudar o diretório de trabalho** <br>
 cd /[letra do diretório]
 
-Criar um diretório <br>
+**Criar um diretório** <br>
 mkdir [Nome da pasta ou diretório]
 
-Criar um arquivo <br>
+**Criar um arquivo** <br>
 touch [nome do arquivo] <br>
 
-Criar um diretório com um arquivo dentro <br>
+**Criar um diretório com um arquivo dentro** <br>
 touch [nome do diretório] / [nome do arquivo] <br>
 
 
