@@ -48,8 +48,32 @@ $ touch [nome do diretório] / [nome do arquivo] <br>
 **Criar um repositório local**
 $ git init
 
-*Exibir itens ocultos**
+**Exibir itens ocultos**
 $ ls -a 
+
+**Verificar status dos arquivos**
+$ git status 
+
+**Adicionar arquivos ao git**
+
+- Adicionar um arquivo especifico para estage área<br>
+  $ git add [nome do arquivo] <br>
+
+- Adicionar todos os arquivos <br>
+  $ git add * <br>
+
+**Adiconar o arquivo ao git**
+  $ git commit -m "[Seu comentário]"
+
+**Exibir o log básico de commit**
+$ git log <br>
+
+
+
+
+ 
+-
+
 
 
 
