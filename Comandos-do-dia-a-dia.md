@@ -40,10 +40,23 @@ cd /[letra do diretório]
 mkdir [Nome da pasta ou diretório]
 
 **Criar um arquivo** <br>
-touch [nome do arquivo] <br>
+$ touch [nome do arquivo] <br>
 
 **Criar um diretório com um arquivo dentro** <br>
-touch [nome do diretório] / [nome do arquivo] <br>
+$ touch [nome do diretório] / [nome do arquivo] <br>
+
+**Criar um repositório local**
+$ git init
+
+*Exibir itens ocultos**
+$ ls -a 
+
+
+
+
+
+
+
 
 
 
