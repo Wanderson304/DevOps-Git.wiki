@@ -7,6 +7,9 @@ Obs: <br>
 - O [?????] também é usada para informar que Enter precisa ser pressionado <br>
 após um comando.
 
+Andameento:
+- Aula: Navegando entre as versões do projeto <br>
+
 **Exibir a versão do Git**<br>
 $ git version <br>
 
