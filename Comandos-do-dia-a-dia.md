@@ -48,11 +48,11 @@ $ touch [nome do diretório] / [nome do arquivo] <br>
 **Criar um repositório local**
 $ git init
 
-**Exibir itens ocultos**
+**Exibir itens ocultos** <br>
 $ ls -a 
 
-**Verificar status dos arquivos**
-$ git status 
+**Verificar status dos arquivos** <br>
+$ git status <br>
 
 **Adicionar arquivos ao git**
 
@@ -65,14 +65,11 @@ $ git status
 **Adiconar o arquivo ao git**
   $ git commit -m "[Seu comentário]"
 
-**Exibir o log básico de commit**
+**Exibir o log básico de commit** <br>
 $ git log <br>
 
-
-
-
- 
--
+**Exibir o log básico de commit com a identificação abreviada** <br>
+$ git log --oneline <br>
 
 
 
