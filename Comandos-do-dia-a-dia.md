@@ -95,6 +95,9 @@ $ git diff <br>
 **Desfazer alterações em um documento** <br>
 $ git checkout [Nome do documento] <br>
 
+**Remover o documento do container**
+$ git reset [nome do documento] <br>
+
 
 
 
