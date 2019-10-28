@@ -40,7 +40,7 @@ $ code <br>
 cd /[letra do diretório]
 
 **Criar um diretório** <br>
-mkdir [Nome da pasta ou diretório]
+mkdir [Nome da pasta ou diretório] <br>
 
 **Criar um arquivo** <br>
 $ touch [nome do arquivo] <br>
@@ -48,7 +48,7 @@ $ touch [nome do arquivo] <br>
 **Criar um diretório com um arquivo dentro** <br>
 $ touch [nome do diretório] / [nome do arquivo] <br>
 
-**Criar um repositório local**
+**Criar um repositório local** <br>
 $ git init
 
 **Exibir os itens do projetos**<br>
@@ -68,7 +68,7 @@ $ git status <br>
 - Adicionar todos os arquivos para o container <br>
   $ git add * <br>
 
-**Adiconar o arquivo ao git**
+**Adiconar o arquivo ao git** <br>
   $ git commit -m "[Seu comentário]"
 
 **Exibir o log básico de commit** <br>
