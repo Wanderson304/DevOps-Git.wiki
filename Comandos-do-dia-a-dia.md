@@ -51,7 +51,10 @@ $ touch [nome do diretório] / [nome do arquivo] <br>
 **Criar um repositório local**
 $ git init
 
-**Exibir itens ocultos** <br>
+**Exibir os itens do projetos**<br>
+$ ls <br>
+
+**Exibir itens ocultos do projetos** <br>
 $ ls -a 
 
 **Verificar status dos arquivos** <br>
