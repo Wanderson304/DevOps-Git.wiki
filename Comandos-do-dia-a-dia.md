@@ -98,6 +98,10 @@ $ git checkout [Nome do documento] <br>
 **Remover o documento do container**
 $ git reset [nome do documento] <br>
 
+**Removendo um commit**
+$ git reset --hard [identificador] <br>
+
+
 
 
 
