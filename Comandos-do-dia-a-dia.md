@@ -14,18 +14,18 @@ Andameento:
 $ git version <br>
 
 **Adicionar um nome ao Git** <br>
-$ git config --global user.name ["Nome_escolhido"] <br>
+$ git config --global user.name <br>
 
 **Adicionar um e-mail ao Git** <br>
-$ git config --global user.email ["Digite_um_e-mail"] <br>
+$ git config --global user.email  <br>
 
 **Limpar a tela do terminal** <br>
 $ clear <br>
 
 **Exibir nome e e-mail associado ao Git** <br>
 
-$ git config user.name [Enter] <br>
-$ git config user.email [Enter] <br>
+$ git config user.name  <br>
+$ git config user.email  <br>
 
 **Exibir editor padrão associado ao Git** <br>
 $ git config core.editor <br>
@@ -62,10 +62,10 @@ $ git status <br>
 
 **Adicionar arquivos ao git**
 
-- Adicionar um arquivo especifico para estage área<br>
+- Adicionar um arquivo especifico para o container<br>
   $ git add [nome do arquivo] <br>
 
-- Adicionar todos os arquivos <br>
+- Adicionar todos os arquivos para o container <br>
   $ git add * <br>
 
 **Adiconar o arquivo ao git**
@@ -78,13 +78,22 @@ $ git log <br>
 $ git log --oneline <br>
 
 **Exibir gráfico de Commit** <br>
-$ git log --graph
+$ git log --graph <br>
 
 **Exibir o ramo do projeto atual** <br>
-$ git branch 
+$ git branch <br>
 
+**Voltando a versão de um documento usando o identificador** <br>
+$ git checkout [Identificador] <br>
 
+**Voltar ao ramo padrão Master** <br>
+$ git checkout master <br>
 
+**Exibir as ultimas mudanças realizadas nos documentos** <br>
+$ git diff <br>
+
+**Desfazer alterações em um documento** <br>
+$ git checkout [Nome do documento] <br>
 
 
 
