@@ -74,6 +74,12 @@ $ git log <br>
 **Exibir o log básico de commit com a identificação abreviada** <br>
 $ git log --oneline <br>
 
+**Exibir gráfico de Commit**
+$ git log --graph
+
+
+
+
 
 
 
