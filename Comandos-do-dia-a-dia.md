@@ -80,7 +80,10 @@ $ git log --oneline <br>
 **Exibir gráfico de Commit** <br>
 $ git log --graph <br>
 
-**Exibir o ramo do projeto atual** <br>
+**Exibir gráfico de Commit com todos os ramos** <br>
+$ git log --oneline --graph --all<br>
+
+**Exibir os ramos do projeto atual** <br>
 $ git branch <br>
 
 **Voltando a versão de um documento usando o identificador** <br>
@@ -101,11 +104,8 @@ $ git reset [nome do documento] <br>
 **Removendo um commit**
 $ git reset --hard [identificador] <br>
 
-
-
-
-
-
+**Criar um novo ramo**
+$ git checkout -b [Nome do ramo] <br>
 
 
 
