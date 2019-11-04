@@ -110,6 +110,12 @@ $ git reset --hard [identificador] <br>
 **Criar um novo ramo**
 $ git checkout -b [Nome do ramo] <br>
 
+**Realizar a fusão de dois ramos** <br>
+Obs: é necessário está no ramo Master <br>
+$ git marge [Nome do ramo para fundir ao master] <br>
+
+
+
 
 
 
