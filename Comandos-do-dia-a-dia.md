@@ -80,6 +80,9 @@ $ git log --oneline <br>
 **Exibir gráfico de Commit** <br>
 $ git log --graph <br>
 
+**Exibir gráfico de Commit detalhado** <br>
+$ git log --graph --all<br>
+
 **Exibir gráfico de Commit com todos os ramos** <br>
 $ git log --oneline --graph --all<br>
 
