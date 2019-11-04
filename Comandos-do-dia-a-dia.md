@@ -35,6 +35,7 @@ $ git config --global core.editor ["Caminho do executável do editor"] <br>
 
 **Abrir o Editor padrão associado ao Git** <br>
 $ code <br>
+$ git commit <br>
 
 **Mudar o diretório de trabalho** <br>
 cd /[letra do diretório]
