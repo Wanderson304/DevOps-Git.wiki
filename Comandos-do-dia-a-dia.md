@@ -8,7 +8,7 @@ Obs: <br>
 após um comando.
 
 Andameento:
-- Aula: Navegando entre as versões do projeto <br>
+- Aula: Enviando um projeto local para o Github - OK <br>
 
 **Exibir a versão do Git**<br>
 $ git version <br>
