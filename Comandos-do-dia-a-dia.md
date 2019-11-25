@@ -115,6 +115,10 @@ $ git checkout -b [Nome do ramo] <br>
 Obs: é necessário está no ramo Master <br>
 $ git marge [Nome do ramo para fundir ao master] <br>
 
+**Ver informaões do diretorio remoto <br>
+$ git remote <br>
+
+
 
 
 
