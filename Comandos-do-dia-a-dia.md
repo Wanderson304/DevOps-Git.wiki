@@ -102,20 +102,20 @@ $ git diff <br>
 **Desfazer alterações em um documento** <br>
 $ git checkout [Nome do documento] <br>
 
-**Remover o documento do container**
+**Remover o documento do container** <br>
 $ git reset [nome do documento] <br>
 
-**Removendo um commit**
+**Removendo um commit** <br>
 $ git reset --hard [identificador] <br>
 
-**Criar um novo ramo**
+**Criar um novo ramo** <br>
 $ git checkout -b [Nome do ramo] <br>
 
 **Realizar a fusão de dois ramos** <br>
 Obs: é necessário está no ramo Master <br>
 $ git marge [Nome do ramo para fundir ao master] <br>
 
-**Ver informaões do diretorio remoto <br>
+**Ver informaões do diretorio remoto** <br>
 $ git remote <br>
 
 
