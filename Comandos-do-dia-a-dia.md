@@ -1,6 +1,7 @@
 
 **Comandos do dia a dia**
 
+[Top 10 Commonly Used Git Commands](https://infotechys.com/top-10-commonly-used-git-commands/) <br>
 [Git Cheat Sheet – 50 Git Commands You Should Know](https://www.freecodecamp.org/news/git-cheat-sheet/?utm_source=www.techopsexamples.com&utm_medium=newsletter&utm_campaign=function-as-a-service-faas&_bhlid=75d2c1afdf3bcb9eb4020dd3e02426202f734b57) <br>
 
 Obs: <br>
