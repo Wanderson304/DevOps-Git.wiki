@@ -3,6 +3,7 @@
 
 [Top 10 Commonly Used Git Commands](https://infotechys.com/top-10-commonly-used-git-commands/) <br>
 [Git Cheat Sheet – 50 Git Commands You Should Know](https://www.freecodecamp.org/news/git-cheat-sheet/?utm_source=www.techopsexamples.com&utm_medium=newsletter&utm_campaign=function-as-a-service-faas&_bhlid=75d2c1afdf3bcb9eb4020dd3e02426202f734b57) <br>
+[Comandos Git: uma lista dos mais usados para simplificar seu trabalho](https://www.hostinger.com.br/tutoriais/comandos-git?utm_campaign=Generic-Tutorials-DSA|NT:Se|LO:BR-t3&utm_medium=ppc&gad_source=1&gbraid=0AAAAADMy-hYFDZXlxVc7l864MKfXvZL75&gclid=Cj0KCQjwoNzABhDbARIsALfY8VPH4xEI6pGhBXJQvgGr7qZCAJdRRrdolPttA09H-_IYxdJxl_ZfO-waArQWEALw_wcB) <br>
 
 Obs: <br>
 - Os comandos dever ser digitados sem o $ <br>
